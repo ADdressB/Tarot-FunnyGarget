@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘塔罗牌占卜</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <div class="shooting-stars">
+        <div class="shooting-star"></div>
+        <div class="shooting-star"></div>
+        <div class="shooting-star"></div>
+        <div class="shooting-star"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="magic-circle"></div>
+            <div class="moon-phase">
+                <span class="moon"></span>
+            </div>
+            <h1 class="main-title">
+                <span class="title-decoration">✧</span>
+                神秘塔罗牌占卜
+                <span class="title-decoration">✧</span>
+            </h1>
+            <p class="subtitle">探索命运的奥秘，聆听灵魂的低语</p>
+        </header>
+
+        <main>
+            <section class="intro-section">
+                <div class="crystal-ball">
+                    <div class="crystal-inner"></div>
+                    <div class="crystal-glow"></div>
+                    <div class="crystal-ring"></div>
+                </div>
+                <p class="intro-text">
+                    在这静谧的星空下，让古老的塔罗牌为你揭示命运的指引。<br>
+                    凝视水晶球，放空心灵，选择你的占卜方式...
+                </p>
+            </section>
+
+            <section class="spread-selection">
+                <h2 class="section-title">选择占卜牌阵</h2>
+                <div class="spread-options">
+                    <div class="spread-card" data-spread="single">
+                        <div class="spread-icon">☽</div>
+                        <h3>单张牌占卜</h3>
+                        <p>简单直接，适合日常指引</p>
+                    </div>
+                    <div class="spread-card" data-spread="three">
+                        <div class="spread-icon">☾</div>
+                        <h3>三张牌占卜</h3>
+                        <p>过去、现在、未来的启示</p>
+                    </div>
+                    <div class="spread-card" data-spread="celtic">
+                        <div class="spread-icon">✦</div>
+                        <h3>凯尔特十字</h3>
+                        <p>深度解读，全面洞察</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="reading-section" id="readingSection">
+                <div class="cards-container" id="cardsContainer"></div>
+                <div class="instruction" id="instruction">
+                    <span class="pulse-text">请先选择上方的占卜牌阵</span>
+                </div>
+                <button class="reveal-btn" id="revealBtn" style="display: none;">
+                    <span class="btn-text">揭示命运</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </section>
+
+            <section class="result-section" id="resultSection" style="display: none;">
+                <h2 class="result-title">命运的启示</h2>
+                <div class="result-cards" id="resultCards"></div>
+                <div class="result-interpretation" id="resultInterpretation"></div>
+                <button class="restart-btn" id="restartBtn">
+                    <span>重新占卜</span>
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-decoration">
+                <span>✧</span>
+                <span>✧</span>
+                <span>✧</span>
+            </div>
+            <p>愿星光指引你的道路</p>
+        </footer>
+    </div>
+
+    <div class="mystical-particles" id="particles"></div>
+    <div class="energy-wave" id="energyWave"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
